@@ -50,7 +50,7 @@ A mobile application designed for campus equipment management and borrowing serv
 - Web Development — 2026
 - App Development — 2025
 - Entrepreneurship — 2025
-- Cisco Certificate — 2025
+- Get Connected — Cisco Networking Academy, 2024
 
 ## 🌐 Languages
 
@@ -60,3 +60,6 @@ A mobile application designed for campus equipment management and borrowing serv
 ---
 
 Always learning, building, and improving.
+## 🔗 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/ali-mohammad-sharkieh)
